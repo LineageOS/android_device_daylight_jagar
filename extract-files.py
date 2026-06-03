@@ -93,6 +93,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/etc/sensors/hals.conf'
     ): blob_fixup()
         .regex_replace('android.hardware.sensors@2.X-subhal-mediatek.so', 'android.hardware.sensors@2.0-subhal-impl-1.0.so'),
+    'vendor/lib/hw/audio.primary.mt6789.so': blob_fixup()
+        .replace_needed('libalsautils.so', 'libalsautils-v31.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
