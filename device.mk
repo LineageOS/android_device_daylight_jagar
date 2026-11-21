@@ -47,10 +47,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := hdpi
 
-# Amber backlight QS
-PRODUCT_PACKAGES += \
-    JagarAmberBacklight
-
 # API
 BOARD_SHIPPING_API_LEVEL := 31
 
@@ -128,7 +124,8 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light-service.jagar
+    android.hardware.light-service.jagar \
+    JagarAmberBacklight
 
 # Media
 PRODUCT_COPY_FILES += \
