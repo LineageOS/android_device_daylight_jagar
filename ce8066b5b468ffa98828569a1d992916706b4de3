@@ -16,6 +16,29 @@
       "message": "Please hold while I check whether patching is necessary",
       "revId": "ce8066b5b468ffa98828569a1d992916706b4de3",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4e2eab0_b1d61a39",
+        "filename": "blob-patches/audio_primary_usb_period.py",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-23T21:35:15Z",
+      "side": 1,
+      "message": "?",
+      "range": {
+        "startLine": 2,
+        "startChar": 31,
+        "endLine": 2,
+        "endChar": 42
+      },
+      "revId": "ce8066b5b468ffa98828569a1d992916706b4de3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
