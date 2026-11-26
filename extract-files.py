@@ -89,6 +89,11 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .replace_needed('libavservices_minijail_vendor.so', 'libavservices_minijail.so')
         .add_needed('libstagefright_foundation-v33.so'),
+    'vendor/etc/media_codecs_c2.xml': blob_fixup()
+        .regex_replace(
+            '<Limit name="size" min="160x160" max="2560x1440" />',
+            '<Limit name="size" min="160x128" max="2560x1440" />',
+        ),
     (
         'vendor/etc/sensors/hals.conf'
     ): blob_fixup()
