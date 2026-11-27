@@ -33,6 +33,42 @@
       "message": "If this was AI-assisted (which it appears to be), you need to add the `Assisted-by: LLM` tag.\n\nSee https://github.com/LineageOS/charter/blob/main/ai-coding-assistants.md",
       "revId": "36e621d5ca0d117be5ac577494f007510470150f",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4abb11ae_55346aa8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38840
+      },
+      "writtenOn": "2026-11-27T17:15:15Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "b3ca5fbf_103df84e",
+      "revId": "36e621d5ca0d117be5ac577494f007510470150f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3ef86cd_1fe33c36",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38840
+      },
+      "writtenOn": "2026-11-27T17:15:15Z",
+      "side": 1,
+      "message": "Assisted-by: LLM\n\nThanks",
+      "parentUuid": "f5a3cd85_3b0c2b20",
+      "revId": "36e621d5ca0d117be5ac577494f007510470150f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
