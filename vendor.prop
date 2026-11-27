@@ -241,3 +241,8 @@ ro.vendor.wifi.sap.interface=ap0
 
 # Widevine
 ro.vendor.mtk_widevine_drm_l3_support=1
+
+# ZRAM
+mmd.zram.comp_algorithm=lz4
+mmd.zram.enabled=true
+mmd.zram.size=25%
