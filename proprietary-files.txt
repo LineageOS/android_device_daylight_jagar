@@ -323,6 +323,9 @@ vendor/lib/egl/libMEOW_data.so
 vendor/lib/egl/libMEOW_qt.so
 vendor/lib/egl/libMEOW_trace.so
 vendor/lib/egl/mt6789/libGLES_mali.so:vendor/lib/egl/libGLES_mali.so
+vendor/lib/hw/mt6789/android.hardware.graphics.allocator@4.0-impl-mediatek.so:vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-mediatek.so
+vendor/lib/hw/mt6789/android.hardware.graphics.mapper@4.0-impl-mediatek.so:vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-mediatek.so
+vendor/lib/hw/mt6789/gralloc.common.so:vendor/lib/hw/gralloc.common.so
 vendor/lib/libOpenCL.so
 vendor/lib/libged.so
 vendor/lib/libgpu_aux.so
