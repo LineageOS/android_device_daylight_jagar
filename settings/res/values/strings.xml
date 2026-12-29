@@ -8,6 +8,17 @@
     <string name="backlight_color_title">Backlight color</string>
     <string name="backlight_amber">Amber</string>
     <string name="backlight_white">White</string>
+
+    <string name="dock_channel_name">Pogo pin dock</string>
+    <string name="dock_attached_title">Dock attached</string>
+    <string name="dock_choose_source">Tap to choose between the dock and USB-C</string>
+    <string name="usb_source_title">Use the dock or USB-C?</string>
+    <string name="usb_source_message">The pogo pins and the USB-C port share one USB connection, so only one can be used at a time.</string>
+    <string name="usb_source_pogo">Dock</string>
+    <string name="usb_source_type_c">USB-C</string>
+    <string name="usb_source_changed_pogo">Using the dock</string>
+    <string name="usb_source_changed_type_c">Using USB-C</string>
+
     <string name="setupwizard_next">Next</string>
     <string name="setup_backlight_title">Choose your backlight color</string>
     <string name="setup_backlight_summary">The backlight mixes amber and white light. Amber has less blue light, which can be easier on your eyes at night. The change is easiest to see in a dim room. You can adjust it later below the brightness slider in Quick Settings.</string>
