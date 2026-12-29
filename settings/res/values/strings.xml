@@ -8,6 +8,11 @@
     <string name="backlight_color_title">Backlight color</string>
     <string name="backlight_amber">Amber</string>
     <string name="backlight_white">White</string>
+
+    <string name="cover_sleep_title">Sleep when the cover closes</string>
+    <string name="cover_sleep_summary">Turn off the screen when a magnetic cover is closed</string>
+    <string name="cover_sleep_error">Couldn\'t change the cover setting</string>
+
     <string name="setupwizard_next">Next</string>
     <string name="setup_backlight_title">Choose your backlight color</string>
     <string name="setup_backlight_summary">The backlight mixes amber and white light. Amber has less blue light, which can be easier on your eyes at night. The change is easiest to see in a dim room. You can adjust it later below the brightness slider in Quick Settings.</string>
