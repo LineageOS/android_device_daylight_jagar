@@ -3,33 +3,6 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-aidl_interface {
-    name: "vendor.daylight.hardware.light.ext",
-    vendor_available: true,
-    srcs: ["aidl/vendor/daylight/hardware/light/ext/*.aidl"],
-    local_include_dir: "aidl",
-    stability: "vintf",
-    frozen: true,
-    versions_with_info: [
-        {
-            version: "1",
-            imports: [],
-        },
-    ],
-    backend: {
-        cpp: {
-            enabled: false,
-        },
-        java: {
-            enabled: true,
-        },
-        ndk: {
-            enabled: true,
-        },
-    },
-    owner: "lineage",
-}
-
 cc_binary {
     name: "android.hardware.light-service.jagar",
     defaults: ["hidl_defaults"],
@@ -42,7 +15,6 @@ cc_binary {
         "models/Color.cpp",
         "Devices.cpp",
         "Lights.cpp",
-        "LightsExt.cpp",
         "Utils.cpp",
         "service.cpp",
     ],
@@ -51,6 +23,5 @@ cc_binary {
         "libbase",
         "libbinder_ndk",
         "android.hardware.light-V2-ndk",
-        "vendor.daylight.hardware.light.ext-V1-ndk",
     ],
 }

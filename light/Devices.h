@@ -7,9 +7,8 @@
 
 #include <devices/LedDevice.h>
 #include <models/IDumpable.h>
-#include <models/State.h>
 
-#include <vector>
+#include <cstdint>
 
 namespace aidl {
 namespace android {
@@ -24,13 +23,13 @@ class Devices : public IDumpable {
 
     bool hasBacklightDevices() const;
 
-    void setBacklightState(const State& state);
-
-    LedDevice* getBacklightDevice(const std::string& name);
+    void setBacklightColor(uint32_t color);
 
   private:
     // Backlight
-    std::vector<LedDevice> mBacklightLedDevices;
+    LedDevice mWhiteBacklight;
+    LedDevice mAmberBacklight;
+    bool mHasBacklightDevices;
 };
 
 }  // namespace light

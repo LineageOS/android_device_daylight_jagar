@@ -52,18 +52,6 @@ bool LedDevice::isOk() const {
     return std::ifstream(mBasePath + kBrightnessNode).good();
 }
 
-bool LedDevice::setState(const State& state) {
-    LightMode mode = LightMode::STATIC;
-    uint32_t flashOnMs = 0, flashOffMs = 0;
-    if (state.effect.type == Effect::Type::TIMED && supportsMode(LightMode::TIMED_UPSTREAM)) {
-        mode = LightMode::TIMED_UPSTREAM;
-        flashOnMs = state.effect.timed.onMs;
-        flashOffMs = state.effect.timed.offMs;
-    }
-
-    return setBrightness(state.color.toBrightness(), mode, flashOnMs, flashOffMs);
-}
-
 std::string LedDevice::getName() const {
     return mName;
 }

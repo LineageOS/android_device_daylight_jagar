@@ -46,7 +46,6 @@ class LedDevice : public IDevice {
     LedDevice(std::string name);
 
     bool isOk() const override;
-    bool setState(const State& state) override;
     void dump(int fd) const override;
 
     /**
