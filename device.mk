@@ -156,7 +156,6 @@ PRODUCT_PACKAGES += \
     FrameworksResOverlayTarget \
     SettingsProviderOverlayTarget \
     SystemUIOverlayTarget \
-    LineageSDKResTarget \
     MssiWifiCountryOverlay \
     NcmTetheringOverlay
 
