@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">Device settings</string>
+    <string name="backlight_color_title">Backlight color</string>
+    <string name="backlight_amber">Amber</string>
+    <string name="backlight_white">White</string>
+    <string name="backlight_amber_rate"><xliff:g id="percentage" example="50%">%1$s</xliff:g> amber</string>
+
+    <string name="setupwizard_next">Next</string>
+    <string name="setup_backlight_title">Choose your backlight color</string>
+    <string name="setup_backlight_summary">The backlight mixes amber and white light. Amber has less blue light, which can be easier on your eyes at night. The change is easiest to see in a dim room. You can adjust it later with the Backlight color tile in Quick Settings, or schedule it in the LiveDisplay settings.</string>
+</resources>

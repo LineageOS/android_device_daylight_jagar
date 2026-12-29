@@ -230,6 +230,10 @@ PRODUCT_PACKAGES += \
     android.hardware.sensors-service.multihal \
     android.hardware.sensors@2.0-subhal-impl-1.0
 
+# Settings
+PRODUCT_PACKAGES += \
+    JagarSettings
+
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 34
 
