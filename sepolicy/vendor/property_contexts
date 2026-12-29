@@ -1,3 +1,5 @@
 ro.vendor.lgsys.utype    u:object_r:vendor_mtk_mnld_prop:s0
 
+vendor.touch.double_tap_to_wake    u:object_r:vendor_power_prop:s0
+
 vendor.wac.              u:object_r:vendor_wac_prop:s0 prefix
