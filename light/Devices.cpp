@@ -8,66 +8,53 @@
 #define LOG_TAG "Devices"
 
 #include <android-base/logging.h>
+#include <models/Color.h>
+
+#include <algorithm>
 
 namespace aidl {
 namespace android {
 namespace hardware {
 namespace light {
 
-static const std::string kLedBacklightDevices[] = {
-        "lcd-backlight",
-        "lcd-backlight-amber",
-};
-
-static std::vector<LedDevice> getBacklightLedDevices() {
-    std::vector<LedDevice> devices;
-
-    for (const auto& device : kLedBacklightDevices) {
-        LedDevice backlight(device);
-        if (backlight.isOk()) {
-            LOG(INFO) << "Found backlight LED device: " << backlight.getName();
-            devices.push_back(backlight);
-        }
-    }
-
-    return devices;
-}
+static constexpr uint32_t kMaxShare = 0xFF;
 
 Devices::Devices()
-    : mBacklightLedDevices(getBacklightLedDevices()) {
-    if (!hasBacklightDevices()) {
-        LOG(INFO) << "No backlight devices found";
+    : mWhiteBacklight("lcd-backlight"),
+      mAmberBacklight("lcd-backlight-amber"),
+      mHasBacklightDevices(mWhiteBacklight.isOk() && mAmberBacklight.isOk()) {
+    if (!mHasBacklightDevices) {
+        LOG(ERROR) << "Backlight devices not found";
     }
 }
 
 bool Devices::hasBacklightDevices() const {
-    return !mBacklightLedDevices.empty();
+    return mHasBacklightDevices;
 }
 
-void Devices::setBacklightState(const State& state) {
-    for (auto& device : mBacklightLedDevices) {
-        device.setState(state);
-    }
-}
+void Devices::setBacklightColor(uint32_t color) {
+    const uint32_t whiteShare = color >> 24;
+    const uint32_t brightness = Color(color | 0xFF000000).toBrightness();
 
-LedDevice* Devices::getBacklightDevice(const std::string& name) {
-    for (auto& device : mBacklightLedDevices) {
-        if (device.getName() == name) {
-            return &device;
-        }
+    uint32_t white = 0;
+    uint32_t amber = 0;
+    if (brightness > 0) {
+        // Level 1 keeps a channel powered without visible light, matching the stock HAL.
+        white = std::max(brightness * whiteShare / kMaxShare, 1u);
+        amber = std::max(brightness - white, 1u);
     }
-    return nullptr;
+
+    mWhiteBacklight.setBrightness(white);
+    mAmberBacklight.setBrightness(amber);
 }
 
 void Devices::dump(int fd) const {
     dprintf(fd, "Backlight LED devices:\n");
-    for (const auto& device : mBacklightLedDevices) {
+    for (const auto* device : {&mWhiteBacklight, &mAmberBacklight}) {
         dprintf(fd, "- ");
-        device.dump(fd);
+        device->dump(fd);
         dprintf(fd, "\n");
     }
-
-    return;
 }
 
 }  // namespace light

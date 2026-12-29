@@ -5,9 +5,6 @@
 
 #pragma once
 
-#include <models/State.h>
-
-#include <aidl/android/hardware/light/HwLightState.h>
 #include <cstdint>
 #include <fstream>
 #include <string>
@@ -16,8 +13,6 @@ namespace aidl {
 namespace android {
 namespace hardware {
 namespace light {
-
-State fromAidl(const HwLightState& value);
 
 uint32_t scaleBrightness(uint8_t brightness, uint32_t maxBrightness);
 
