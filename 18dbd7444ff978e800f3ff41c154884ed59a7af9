@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3cb21109_1bbe366c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-29T17:42:40Z",
+      "side": 1,
+      "message": "Can you instead implement whatever you\u0027re doing here in the common lights AIDL service?",
+      "revId": "18dbd7444ff978e800f3ff41c154884ed59a7af9",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
