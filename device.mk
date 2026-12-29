@@ -151,6 +151,7 @@ $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 PRODUCT_PACKAGES += \
     FrameworksResOverlayTarget \
+    SettingsProviderOverlayTarget \
     SystemUIOverlayTarget \
     LineageSDKResTarget
 
