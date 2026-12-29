@@ -36,5 +36,15 @@
                 android:name="android.service.quicksettings.TILE_CATEGORY"
                 android:value="android.service.quicksettings.CATEGORY_DISPLAY" />
         </service>
+
+        <provider
+            android:name=".cover.CoverSettingsProvider"
+            android:authorities="org.lineageos.settings.device.cover"
+            android:exported="true"
+            android:permission="android.permission.WRITE_SECURE_SETTINGS">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+            </intent-filter>
+        </provider>
     </application>
 </manifest>
