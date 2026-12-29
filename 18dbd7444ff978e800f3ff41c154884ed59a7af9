@@ -88,6 +88,24 @@
       "parentUuid": "ef623eb0_a98201e9",
       "revId": "18dbd7444ff978e800f3ff41c154884ed59a7af9",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aca9cf1a_d70827d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-29T18:35:55Z",
+      "side": 1,
+      "message": "Done for the hardware/lineage moves, liveDisplay can be done if needed but will require the rework of the framework commits thats been done for the sliders here",
+      "parentUuid": "d0e5a832_03926baa",
+      "revId": "18dbd7444ff978e800f3ff41c154884ed59a7af9",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
