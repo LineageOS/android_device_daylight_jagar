@@ -4,6 +4,27 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Scan codes of the extra hardware buttons the user can assign actions to, in the order
+         they are shown. The arrays below use the same order. Leave empty if there are none. -->
+    <integer-array name="config_extraButtonScanCodes" translatable="false">
+        <item>88</item>
+        <item>87</item>
+    </integer-array>
+
+    <!-- Names of the extra buttons, for example "Top button". Buttons without a name are
+         numbered. -->
+    <string-array name="config_extraButtonNames">
+        <item>Top button</item>
+        <item>Assistant button</item>
+    </string-array>
+
+    <!-- What pressing each extra button does by default: none, key:<keycode> to send another key
+         or app:<package>/<activity> to open an app. Buttons without an entry do nothing. -->
+    <string-array name="config_extraButtonDefaultActions" translatable="false">
+        <item>key:120</item>
+        <item>key:231</item>
+    </string-array>
+
     <!-- All the capabilities of the LEDs on this device, stored as a bit field.
          This integer should equal the sum of the corresponding value for each
          of the following capabilities present:
