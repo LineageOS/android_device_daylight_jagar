@@ -131,8 +131,9 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light-service.jagar \
-    JagarAmberBacklight
+    android.hardware.light-service.lineage
+
+$(call soong_config_set_bool,lineagelight,enable_color_balance,true)
 
 # Media
 PRODUCT_COPY_FILES += \
