@@ -48,5 +48,9 @@ on property:vendor.all.modules.ready=1
     chmod 0664 /sys/class/leds/lcd-backlight-amber/brightness
     chown system system /sys/class/leds/lcd-backlight-amber/brightness
 
+    # Pogo pin dock
+    chown system system /proc/mtk_typec/1usbsel
+    chown system system /proc/mtk_typec/pogo_id
+
 on property:vendor.touch.double_tap_to_wake=*
     write /sys/devices/platform/soc/11e00000.i2c/i2c-0/0-0041/gesture ${vendor.touch.double_tap_to_wake}
