@@ -9,4 +9,7 @@
 
     <!-- The default tiles to display in QuickSettings after the internet tile split-->
     <string name="quick_settings_tiles_default_split" translatable="false">wifi,bt,cell,cast,dnd,wallet,airplane,rotation,flashlight,battery,alarm,controls,screenrecord</string>
+
+    <!-- Whether the display can only show shades of gray -->
+    <bool name="config_monochromeDisplay">true</bool>
 </resources>
