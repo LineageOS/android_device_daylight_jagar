@@ -124,8 +124,7 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light-service.jagar \
-    JagarAmberBacklight
+    android.hardware.light-service.lineage
 
 # Media
 PRODUCT_COPY_FILES += \
