@@ -34,6 +34,24 @@
       "parentUuid": "3cb21109_1bbe366c",
       "revId": "18dbd7444ff978e800f3ff41c154884ed59a7af9",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd1f4504_42d7df1c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-29T17:44:26Z",
+      "side": 1,
+      "message": "I asked the same when they imported the HAL: https://review.lineageos.org/c/LineageOS/android_device_daylight_jagar/+/514197",
+      "parentUuid": "3cb21109_1bbe366c",
+      "revId": "18dbd7444ff978e800f3ff41c154884ed59a7af9",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
