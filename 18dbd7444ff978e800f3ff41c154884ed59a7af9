@@ -70,6 +70,24 @@
       "parentUuid": "fd1f4504_42d7df1c",
       "revId": "18dbd7444ff978e800f3ff41c154884ed59a7af9",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0e5a832_03926baa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-29T17:53:34Z",
+      "side": 1,
+      "message": "Also, I feel like whatever was happening there could be implemented in LiveDisplay...",
+      "parentUuid": "ef623eb0_a98201e9",
+      "revId": "18dbd7444ff978e800f3ff41c154884ed59a7af9",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
