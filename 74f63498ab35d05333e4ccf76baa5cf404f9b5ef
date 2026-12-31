@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f96d884_bd5c4bd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-31T15:33:12Z",
+      "side": 1,
+      "message": "Will update the impl as per `24-input-actions` topic",
+      "revId": "74f63498ab35d05333e4ccf76baa5cf404f9b5ef",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
