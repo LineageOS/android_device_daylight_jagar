@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4fce59dc_14a22330",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39234
+      },
+      "writtenOn": "2027-01-02T08:16:35Z",
+      "side": 1,
+      "message": "I\u0027ve tested and used this previously on 23.2 gsi lineage build, similar to my PR https://github.com/sethforprivacy/dc1-lineage-gsi/pull/14",
+      "revId": "9802cd1b3ad02f29b041cde6fba2d7492ab8d5f7",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
